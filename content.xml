@@ -1,0 +1,1523 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260408184900S47EFL</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260408184900TDP8OI</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Proyecto Vitalfit 4.0: Diseño y Gestión de un estilo de Vida Activo y Saludable</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>José J. Sánchez Palos</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Proyecto de competencia digital y autogestión de la condición física para el bienestar integral y la salud mental, dirigido al alumnado de 4º de ESO para fomentar la toma de decisiones autónomas sobre el estilo de vida saludable.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>public domain</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1775666885825</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mnqa7tpn-1rbw0ddgj</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¡Bienvenido al Proyecto VitalFit 4.0!</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¡Bienvenido al Proyecto VitalFit 4.0!</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¡Bienvenido a Vitalfit!</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>¡Bienvenido al Proyecto VitalFit 4.0!</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnqa7tpn-1rbw0ddgj</odePageId>
+      <odeBlockId>20260405164033OQYAEQ</odeBlockId>
+      <blockName>Presentación del proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqa7tpn-1rbw0ddgj</odePageId>
+          <odeBlockId>20260405164033OQYAEQ</odeBlockId>
+          <odeIdeviceId>20260404113451141ROO</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">¿Estás listo para tomar el control de tu propia energía y transformar tu estilo de vida?<br /></p>
+<p style="text-align: justify;">En este proyecto no vamos solo a "hacer gimnasia"; <strong>vamos a aprender a gestionar nuestro propio cuerpo.</strong> A lo largo de este trimestre, tú serás el protagonista de tu bienestar integral a través de tres <strong>pilares fundamentales</strong>:<br />          1. Entrenamiento Físico: Diseñarás tu propia rutina de ejercicios.<br />          2. Nutrición Consciente: Entenderás qué combustible necesita tu cuerpo.<br />          3. Salud Mental: Aprenderás herramientas para gestionar el estrés académico.<br /></p>
+<p style="text-align: justify;">Utilizaremos herramientas digitales para registrar tus progresos y ver cómo, paso a paso, te conviertes en una persona más activa y saludable.</p>
+<p style="text-align: justify;">¡Empezamos el viaje!</p>
+<p style="text-align: justify;">Descripción de la actividad (Actividad 2.1):   <a href="https://view.genially.com/69b0879d59e213fdf527af3d" target="_blank" id="link_0" rel="noopener" title="">https://view.genially.com/69b0879d59e213fdf527af3d</a></p>
+<div class="pre-code">
+<div>
+<pre><code></code></pre>
+<div style="width: 100%;">
+<div style="position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;"><iframe width="1200" height="675" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" title="Acondicionamiento físico en datos" frameborder="0" src="https://view.genially.com/69b0879d59e213fdf527af3d" type="text/html" allowscriptaccess="always" allowfullscreen="allowfullscreen" scrolling="yes" allownetworking="all"></iframe></div>
+</div>
+<pre><code></code></pre>
+</div>
+</div>
+<p> </p>
+<figure class="exe-figure position-center" style="width: 1366px;"><img src="{{context_path}}/content/resources/mahmurmarganti-woman-5605529_1920.jpg" title="Mujer deporte" width="1366" height="911" alt="Mujer deporte." />
+<figcaption class="figcaption"><a href="https://pixabay.com/es/photos/mujer-corredor-deporte-corriendo-5605529/" class="author" target="_blank" rel="noopener">MahmurMarganti</a>. <a href="https://pixabay.com/es/photos/mujer-corredor-deporte-corriendo-5605529/" class="title" target="_blank" rel="noopener"><em>Fuente: Pixabay. Autor: Pexels. Licencia: Pixabay License (CC0)</em></a></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260404113451141ROO","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">¿Estás listo para tomar el control de tu propia energía y transformar tu estilo de vida?<br /></p>\n<p style=\"text-align: justify;\">En este proyecto no vamos solo a \"hacer gimnasia\"; <strong>vamos a aprender a gestionar nuestro propio cuerpo.</strong> A lo largo de este trimestre, tú serás el protagonista de tu bienestar integral a través de tres <strong>pilares fundamentales</strong>:<br />          1. Entrenamiento Físico: Diseñarás tu propia rutina de ejercicios.<br />          2. Nutrición Consciente: Entenderás qué combustible necesita tu cuerpo.<br />          3. Salud Mental: Aprenderás herramientas para gestionar el estrés académico.<br /></p>\n<p style=\"text-align: justify;\">Utilizaremos herramientas digitales para registrar tus progresos y ver cómo, paso a paso, te conviertes en una persona más activa y saludable.</p>\n<p style=\"text-align: justify;\">¡Empezamos el viaje!</p>\n<p style=\"text-align: justify;\">Descripción de la actividad (Actividad 2.1):   <a href=\"https://view.genially.com/69b0879d59e213fdf527af3d\" target=\"_blank\" id=\"link_0\" rel=\"noopener\" title=\"\">https://view.genially.com/69b0879d59e213fdf527af3d</a></p>\n<div class=\"pre-code\">\n<div>\n<pre><code></code></pre>\n<div style=\"width: 100%;\">\n<div style=\"position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;\"><iframe width=\"1200\" height=\"675\" style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%;\" title=\"Acondicionamiento físico en datos\" frameborder=\"0\" src=\"https://view.genially.com/69b0879d59e213fdf527af3d\" type=\"text/html\" allowscriptaccess=\"always\" allowfullscreen=\"allowfullscreen\" scrolling=\"yes\" allownetworking=\"all\"></iframe></div>\n</div>\n<pre><code></code></pre>\n</div>\n</div>\n<p> </p>\n<figure class=\"exe-figure position-center\" style=\"width: 1366px;\"><img src=\"{{context_path}}/content/resources/mahmurmarganti-woman-5605529_1920.jpg\" title=\"Mujer deporte\" width=\"1366\" height=\"911\" alt=\"Mujer deporte.\" />\n<figcaption class=\"figcaption\"><a href=\"https://pixabay.com/es/photos/mujer-corredor-deporte-corriendo-5605529/\" class=\"author\" target=\"_blank\" rel=\"noopener\">MahmurMarganti</a>. <a href=\"https://pixabay.com/es/photos/mujer-corredor-deporte-corriendo-5605529/\" class=\"title\" target=\"_blank\" rel=\"noopener\"><em>Fuente: Pixabay. Autor: Pexels. Licencia: Pixabay License (CC0)</em></a></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnqa7tpv-c7wm20brc</odePageId>
+  <odeParentPageId>page-mnqa7tpn-1rbw0ddgj</odeParentPageId>
+  <pageName>Guía Didáctica Proyecto VitalFit 4.0</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía Didáctica Proyecto VitalFit 4.0</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía Didáctica Proyecto VitalFit 4.0</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Guía Didáctica Proyecto VitalFit 4.0</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnqa7tpv-c7wm20brc</odePageId>
+      <odeBlockId>20260405164033FGDPEG</odeBlockId>
+      <blockName>Introducción</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqa7tpv-c7wm20brc</odePageId>
+          <odeBlockId>20260405164033FGDPEG</odeBlockId>
+          <odeIdeviceId>20260404201040872K4E</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Este proyecto está diseñado para alumnado de 4º de ESO dentro del área de Educación Física, con un enfoque centrado en la autogestión de la condición física y el bienestar integral.</p>
+<p style="text-align: justify;">La propuesta combina el trabajo físico con el uso de herramientas digitales sencillas, permitiendo al alumnado desarrollar hábitos saludables mientras mejora su competencia digital.</p>
+<p style="text-align: justify;">Además, este recurso ha sido diseñado siguiendo los principios del Diseño Universal para el Aprendizaje (DUA), favoreciendo la accesibilidad, la motivación y la participación de todo el alumnado.</p>
+<p><br /></p>
+<ul>
+<li style="text-align: justify;"><strong>Diseño del Plan de entrenamiento</strong>:  <a href="https://drive.google.com/file/d/1N_uO3Lxtgk_eVtVrpqvis7yo_8R8vP24/view?usp=sharing" target="_blank" id="link_2" rel="noopener" title=""><span style="text-decoration: underline;">Herramientas para el Proyecto</span></a> (Actividad 4.1)
+<p style="text-align: justify;"><br /></p>
+<p style="text-align: justify;"><br /></p>
+<embed width="100%" height="300" src="{{context_path}}/content/resources/Actividad 4.1  herramientas para el proyecto.pdf" type="application/pdf"></embed></li>
+</ul>
+<p style="text-align: justify;">El <strong>producto final</strong> planteado en la actividad 2.1, es que tras unas semanas de entrenamiento y recogida de datos:</p>
+<p style="text-align: justify;">“Cada alumno elaborará y entregará una hoja de registro digital simplificada donde se refleje el trabajo realizado, las sensaciones percibidas y una breve autoevaluación de su proceso”.</p>
+<p style="text-align: justify;">Para llevar a cabo esta tarea deberán utilizar dos  herramientas digitales: <strong>Google Sheets y Canva</strong>.</p>
+<p style="text-align: justify;">Al usar ambas,  el resultado final esperado puede ser mucho más profesional ya que el objetivo final es que el alumnado de 4º ESO desarrolle una competencia digital completa: por un lado, la gestión y análisis de datos objetivos (cargas, repeticiones, volumen) con <strong>Google Sheets</strong> y, por otro, la capacidad de síntesis (diario de sensaciones), comunicación visual y exposición a sus compañeros de sus reflexiones y autoevaluación con <strong>Canva</strong>.</p>
+<p style="text-align: justify;"><br /></p>
+<p style="text-align: justify;"><strong> Justificación de la elección:</strong></p>
+<p style="text-align: justify;">·       <strong> <span style="text-decoration: underline;">Versatilidad y Contexto</span></strong>: Aprovechamos el entorno Google Workspace del centro para que el <strong>registro en Sheets sea inmediato</strong> tras la sesión (uso de dispositivos de los que dispone el centro como son las tablets y ordenadores según sea en la pista o en el aula, además de pizarras digitales para mostrar sus presentaciones.). <strong>Canva aporta la versatilidad creativa</strong>, permitiendo integrar fotos de sus registros de Sheets o vídeos de su técnica, logrando un producto final mucho más profesional que un simple documento de texto.</p>
+<p style="text-align: justify;">·       <strong> <span style="text-decoration: underline;">Edad y Competencia Digital</span>:</strong> Los alumnos de 4º ESO están en un buen momento para aprender a <strong>interpretar gráficas</strong> sencillas de progreso en una hoja de cálculo, una habilidad que ya han trabajado en otras materias y que se verá reforzada. Canva es una herramienta que ya conocen o que dominarán con rapidez al ser bastante intuitiva, lo que aumenta la motivación por el <strong>diseño estético de su trabajo</strong>.</p>
+<p style="text-align: justify;">·        <strong><span style="text-decoration: underline;">Accesibilidad</span>:</strong> La propuesta es inclusiva ya que <strong>Google Sheets</strong> permite configurar casillas de verificación y menús desplegables para <strong>simplificar la entrada de datos</strong> a alumnos con dificultades motrices o de organización. <strong>Canva</strong> permite incluir notas de voz o vídeos para aquellos que prefieren la <strong>expresión oral frente a la escrita</strong> en su autoevaluación, garantizando que todos puedan comunicar su proceso según sus capacidades y como he mencionado anteriormente con los dispositivos de los que dispone el centro y que están a disposición de los alumnos como son las tablets, ordenadores y pantallas.</p>
+<p style="text-align: justify;">·        <strong><span style="text-decoration: underline;">Uso Crítico y Autónomo</span>:</strong> Es muy importante que en este trabajo el <strong>alumno sea crítico</strong> y que su tarea no solo se limite a una <strong>recogida de datos</strong>, <strong>después deberá interpretarlos sacando unas conclusiones</strong> que le sirvan para, si lo cree conveniente, hacer algunos cambios en su día a día, como podría ser llevar una <strong>vida más saludable</strong> incorporando el deporte como parte esencial de su vida, si el alumno concluye, tras las 12 semanas de entrenamiento, que ha experimentado <strong>adaptaciones fisiológicas positivas</strong> y unas mejora en su bienestar, integrará el deporte como un hábito esencial en su vida.  Al separar el "dato" de la "reflexión", obligamos al alumno a mirar sus propios números en Sheets antes de escribir su autoevaluación en Canva, lo que fomenta un pensamiento crítico sobre su propio rendimiento y una mayor autonomía en su futuro cuidado físico.</p>
+<p style="text-align: justify;"> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260404201040872K4E","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Este proyecto está diseñado para alumnado de 4º de ESO dentro del área de Educación Física, con un enfoque centrado en la autogestión de la condición física y el bienestar integral.</p>\n<p style=\"text-align: justify;\">La propuesta combina el trabajo físico con el uso de herramientas digitales sencillas, permitiendo al alumnado desarrollar hábitos saludables mientras mejora su competencia digital.</p>\n<p style=\"text-align: justify;\">Además, este recurso ha sido diseñado siguiendo los principios del Diseño Universal para el Aprendizaje (DUA), favoreciendo la accesibilidad, la motivación y la participación de todo el alumnado.</p>\n<p><br /></p>\n<ul>\n<li style=\"text-align: justify;\"><strong>Diseño del Plan de entrenamiento</strong>:  <a href=\"https://drive.google.com/file/d/1N_uO3Lxtgk_eVtVrpqvis7yo_8R8vP24/view?usp=sharing\" target=\"_blank\" id=\"link_2\" rel=\"noopener\" title=\"\"><span style=\"text-decoration: underline;\">Herramientas para el Proyecto</span></a> (Actividad 4.1)\n<p style=\"text-align: justify;\"><br /></p>\n<p style=\"text-align: justify;\"><br /></p>\n<embed width=\"100%\" height=\"300\" src=\"{{context_path}}/content/resources/Actividad 4.1  herramientas para el proyecto.pdf\" type=\"application/pdf\"></embed></li>\n</ul>\n<p style=\"text-align: justify;\">El <strong>producto final</strong> planteado en la actividad 2.1, es que tras unas semanas de entrenamiento y recogida de datos:</p>\n<p style=\"text-align: justify;\">“Cada alumno elaborará y entregará una hoja de registro digital simplificada donde se refleje el trabajo realizado, las sensaciones percibidas y una breve autoevaluación de su proceso”.</p>\n<p style=\"text-align: justify;\">Para llevar a cabo esta tarea deberán utilizar dos  herramientas digitales: <strong>Google Sheets y Canva</strong>.</p>\n<p style=\"text-align: justify;\">Al usar ambas,  el resultado final esperado puede ser mucho más profesional ya que el objetivo final es que el alumnado de 4º ESO desarrolle una competencia digital completa: por un lado, la gestión y análisis de datos objetivos (cargas, repeticiones, volumen) con <strong>Google Sheets</strong> y, por otro, la capacidad de síntesis (diario de sensaciones), comunicación visual y exposición a sus compañeros de sus reflexiones y autoevaluación con <strong>Canva</strong>.</p>\n<p style=\"text-align: justify;\"><br /></p>\n<p style=\"text-align: justify;\"><strong> Justificación de la elección:</strong></p>\n<p style=\"text-align: justify;\">·       <strong> <span style=\"text-decoration: underline;\">Versatilidad y Contexto</span></strong>: Aprovechamos el entorno Google Workspace del centro para que el <strong>registro en Sheets sea inmediato</strong> tras la sesión (uso de dispositivos de los que dispone el centro como son las tablets y ordenadores según sea en la pista o en el aula, además de pizarras digitales para mostrar sus presentaciones.). <strong>Canva aporta la versatilidad creativa</strong>, permitiendo integrar fotos de sus registros de Sheets o vídeos de su técnica, logrando un producto final mucho más profesional que un simple documento de texto.</p>\n<p style=\"text-align: justify;\">·       <strong> <span style=\"text-decoration: underline;\">Edad y Competencia Digital</span>:</strong> Los alumnos de 4º ESO están en un buen momento para aprender a <strong>interpretar gráficas</strong> sencillas de progreso en una hoja de cálculo, una habilidad que ya han trabajado en otras materias y que se verá reforzada. Canva es una herramienta que ya conocen o que dominarán con rapidez al ser bastante intuitiva, lo que aumenta la motivación por el <strong>diseño estético de su trabajo</strong>.</p>\n<p style=\"text-align: justify;\">·        <strong><span style=\"text-decoration: underline;\">Accesibilidad</span>:</strong> La propuesta es inclusiva ya que <strong>Google Sheets</strong> permite configurar casillas de verificación y menús desplegables para <strong>simplificar la entrada de datos</strong> a alumnos con dificultades motrices o de organización. <strong>Canva</strong> permite incluir notas de voz o vídeos para aquellos que prefieren la <strong>expresión oral frente a la escrita</strong> en su autoevaluación, garantizando que todos puedan comunicar su proceso según sus capacidades y como he mencionado anteriormente con los dispositivos de los que dispone el centro y que están a disposición de los alumnos como son las tablets, ordenadores y pantallas.</p>\n<p style=\"text-align: justify;\">·        <strong><span style=\"text-decoration: underline;\">Uso Crítico y Autónomo</span>:</strong> Es muy importante que en este trabajo el <strong>alumno sea crítico</strong> y que su tarea no solo se limite a una <strong>recogida de datos</strong>, <strong>después deberá interpretarlos sacando unas conclusiones</strong> que le sirvan para, si lo cree conveniente, hacer algunos cambios en su día a día, como podría ser llevar una <strong>vida más saludable</strong> incorporando el deporte como parte esencial de su vida, si el alumno concluye, tras las 12 semanas de entrenamiento, que ha experimentado <strong>adaptaciones fisiológicas positivas</strong> y unas mejora en su bienestar, integrará el deporte como un hábito esencial en su vida.  Al separar el \"dato\" de la \"reflexión\", obligamos al alumno a mirar sus propios números en Sheets antes de escribir su autoevaluación en Canva, lo que fomenta un pensamiento crítico sobre su propio rendimiento y una mayor autonomía en su futuro cuidado físico.</p>\n<p style=\"text-align: justify;\"> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnqa7tpv-c7wm20brc</odePageId>
+      <odeBlockId>20260405164033HSCCVP</odeBlockId>
+      <blockName>Relación entre tareas y criterios de evaluación:</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqa7tpv-c7wm20brc</odePageId>
+          <odeBlockId>20260405164033HSCCVP</odeBlockId>
+          <odeIdeviceId>20260404205025773XFP</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">El proyecto “VitalFit 4.0” establece una relación coherente entre las tareas planteadas al alumnado y los criterios de evaluación definidos, garantizando una evaluación continua y formativa a lo largo de todo el proceso.</p>
+<p style="text-align: justify;">En primer lugar, la <strong>evaluación inicial</strong> o diagnóstico, en la que el alumnado registra sus datos biométricos, hábitos de salud y condición física, se vincula con el <strong>criterio 1.1</strong>, centrado en la planificación y autorregulación de la actividad física. Esta fase permite establecer un punto de partida individualizado y fomenta la autoevaluación mediante el uso de herramientas digitales como Google Sheets.</p>
+<p style="text-align: justify;"><strong>La planificación del entrenamiento y diseño de rutinas personalizadas</strong> también se relaciona con el <strong>criterio 1.1</strong>, ya que el alumnado debe diseñar su propio plan de actividad física de forma autónoma, adaptándolo a sus necesidades e intereses.</p>
+<p style="text-align: justify;">Durante la fase de entrenamiento y registro, el alumnado realiza un <strong>seguimiento semanal</strong> de su actividad, registrando cargas, sensaciones y evolución. Esta tarea vuelve a vincularse con el <strong>criterio 1.1</strong>, reforzando la autorregulación, la constancia y el uso de herramientas digitales para el seguimiento del progreso.</p>
+<p style="text-align: justify;">Finalmente, <strong>el análisis y presentación de resultados</strong>, mediante la elaboración de un informe visual, se relaciona con el <strong>criterio 1.6</strong>, que hace referencia al uso crítico y reflexivo de herramientas digitales. En esta fase, el alumnado transforma los datos recogidos en información significativa, desarrollando su capacidad de análisis y reflexión.</p>
+<p style="text-align: justify;">De este modo, el proyecto integra de forma progresiva la adquisición de <strong>hábitos saludables</strong> con el desarrollo de la competencia digital, asegurando una evaluación alineada con los objetivos de aprendizaje. </p>
+<p style="text-align: justify;"><br /></p>
+<p style="text-align: justify;"><a href="https://drive.google.com/file/d/1Zpnc6zE8vmsHXfd-a4_6UKpHGORc-DH1/view?usp=drive_link" target="_blank" id="link_3" rel="noopener"><b id="link_2"><span style="text-decoration: underline;">Asociamos tareas a criterios de evaluación</span></b></a>  (Actividad 6.1)</p>
+<p style="text-align: justify;"><strong>La evaluación del proyecto</strong> se plantea como un proceso continuo, formativo y coherente, en el que cada tarea contribuye al desarrollo progresivo de los aprendizajes del alumnado. La relación entre tareas y criterios de evaluación permite valorar no solo el <strong>resultado final,</strong> sino también el <strong>proceso</strong> seguido, fomentando la autonomía, la reflexión y el uso responsable de herramientas digitales.</p>
+<p style="text-align: justify;"><strong></strong><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260404205025773XFP","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">El proyecto “VitalFit 4.0” establece una relación coherente entre las tareas planteadas al alumnado y los criterios de evaluación definidos, garantizando una evaluación continua y formativa a lo largo de todo el proceso.</p>\n<p style=\"text-align: justify;\">En primer lugar, la <strong>evaluación inicial</strong> o diagnóstico, en la que el alumnado registra sus datos biométricos, hábitos de salud y condición física, se vincula con el <strong>criterio 1.1</strong>, centrado en la planificación y autorregulación de la actividad física. Esta fase permite establecer un punto de partida individualizado y fomenta la autoevaluación mediante el uso de herramientas digitales como Google Sheets.</p>\n<p style=\"text-align: justify;\"><strong>La planificación del entrenamiento y diseño de rutinas personalizadas</strong> también se relaciona con el <strong>criterio 1.1</strong>, ya que el alumnado debe diseñar su propio plan de actividad física de forma autónoma, adaptándolo a sus necesidades e intereses.</p>\n<p style=\"text-align: justify;\">Durante la fase de entrenamiento y registro, el alumnado realiza un <strong>seguimiento semanal</strong> de su actividad, registrando cargas, sensaciones y evolución. Esta tarea vuelve a vincularse con el <strong>criterio 1.1</strong>, reforzando la autorregulación, la constancia y el uso de herramientas digitales para el seguimiento del progreso.</p>\n<p style=\"text-align: justify;\">Finalmente, <strong>el análisis y presentación de resultados</strong>, mediante la elaboración de un informe visual, se relaciona con el <strong>criterio 1.6</strong>, que hace referencia al uso crítico y reflexivo de herramientas digitales. En esta fase, el alumnado transforma los datos recogidos en información significativa, desarrollando su capacidad de análisis y reflexión.</p>\n<p style=\"text-align: justify;\">De este modo, el proyecto integra de forma progresiva la adquisición de <strong>hábitos saludables</strong> con el desarrollo de la competencia digital, asegurando una evaluación alineada con los objetivos de aprendizaje. </p>\n<p style=\"text-align: justify;\"><br /></p>\n<p style=\"text-align: justify;\"><a href=\"https://drive.google.com/file/d/1Zpnc6zE8vmsHXfd-a4_6UKpHGORc-DH1/view?usp=drive_link\" target=\"_blank\" id=\"link_3\" rel=\"noopener\"><b id=\"link_2\"><span style=\"text-decoration: underline;\">Asociamos tareas a criterios de evaluación</span></b></a>  (Actividad 6.1)</p>\n<p style=\"text-align: justify;\"><strong>La evaluación del proyecto</strong> se plantea como un proceso continuo, formativo y coherente, en el que cada tarea contribuye al desarrollo progresivo de los aprendizajes del alumnado. La relación entre tareas y criterios de evaluación permite valorar no solo el <strong>resultado final,</strong> sino también el <strong>proceso</strong> seguido, fomentando la autonomía, la reflexión y el uso responsable de herramientas digitales.</p>\n<p style=\"text-align: justify;\"><strong></strong><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnqa7tpv-c7wm20brc</odePageId>
+      <odeBlockId>20260405164033RJQSFG</odeBlockId>
+      <blockName>Competencias específicas trabajadas</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqa7tpv-c7wm20brc</odePageId>
+          <odeBlockId>20260405164033RJQSFG</odeBlockId>
+          <odeIdeviceId>20260404210813756PZR</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">A través del desarrollo del proyecto “VitalFit 4.0”, el alumnado trabajará las siguientes competencias específicas:</p>
+<p style="text-align: justify;">1. Adoptar un <strong>estilo de vida activo y saludable</strong> de forma autónoma, valorando la importancia del ejercicio físico en el bienestar general.<br />2. <strong>Planificar y aplicar rutinas básicas de actividad física</strong> adaptadas a sus propias necesidades, intereses y nivel de condición física.<br />3. <strong>Utilizar herramientas digitales</strong> para registrar, analizar y mejorar hábitos relacionados con la actividad física y la salud.<br />4. Desarrollar la <strong>capacidad de reflexión</strong> sobre su propio proceso de aprendizaje, identificando progresos, dificultades y posibles mejoras.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260404210813756PZR","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">A través del desarrollo del proyecto “VitalFit 4.0”, el alumnado trabajará las siguientes competencias específicas:</p>\n<p style=\"text-align: justify;\">1. Adoptar un <strong>estilo de vida activo y saludable</strong> de forma autónoma, valorando la importancia del ejercicio físico en el bienestar general.<br />2. <strong>Planificar y aplicar rutinas básicas de actividad física</strong> adaptadas a sus propias necesidades, intereses y nivel de condición física.<br />3. <strong>Utilizar herramientas digitales</strong> para registrar, analizar y mejorar hábitos relacionados con la actividad física y la salud.<br />4. Desarrollar la <strong>capacidad de reflexión</strong> sobre su propio proceso de aprendizaje, identificando progresos, dificultades y posibles mejoras.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnqa7tpv-c7wm20brc</odePageId>
+      <odeBlockId>20260405164033AOPERB</odeBlockId>
+      <blockName>Orientaciones para el profesorado</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqa7tpv-c7wm20brc</odePageId>
+          <odeBlockId>20260405164033AOPERB</odeBlockId>
+          <odeIdeviceId>2026040421150477162T</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">El proyecto “VitalFit 4.0” ha sido diseñado para poder adaptarse a diferentes contextos educativos y niveles de competencia digital, tanto del alumnado como del profesorado.</p>
+<p style="text-align: justify;">Para su correcta implementación en el aula, se recomienda:</p>
+<p style="text-align: justify;">1. <strong>Introducir de forma progresiva las herramientas digitales</strong>, especialmente en contextos donde el alumnado o el docente no tenga experiencia previa.<br />2. <strong>Priorizar el aprendizaje práctico y significativo</strong> frente a la complejidad tecnológica, centrando la atención en los objetivos educativos.<br />3. <strong>Adaptar las actividades a la diversidad del alumnado</strong>, permitiendo diferentes niveles de exigencia física y ritmos de aprendizaje.<br />4. <strong>Fomentar la autonomía del alumnado </strong>en la toma de decisiones relacionadas con su actividad física y hábitos saludables.<br />5. Utilizar el proyecto como una oportunidad para <strong>desarrollar la competencia digital</strong> de forma transversal e integrada en el proceso de aprendizaje.<br />6. Prever posibles dificultades técnicas mediante <strong>estrategias alternativas</strong> (uso offline, trabajo en papel, apoyo entre iguales), garantizando la continuidad del aprendizaje.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"2026040421150477162T","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">El proyecto “VitalFit 4.0” ha sido diseñado para poder adaptarse a diferentes contextos educativos y niveles de competencia digital, tanto del alumnado como del profesorado.</p>\n<p style=\"text-align: justify;\">Para su correcta implementación en el aula, se recomienda:</p>\n<p style=\"text-align: justify;\">1. <strong>Introducir de forma progresiva las herramientas digitales</strong>, especialmente en contextos donde el alumnado o el docente no tenga experiencia previa.<br />2. <strong>Priorizar el aprendizaje práctico y significativo</strong> frente a la complejidad tecnológica, centrando la atención en los objetivos educativos.<br />3. <strong>Adaptar las actividades a la diversidad del alumnado</strong>, permitiendo diferentes niveles de exigencia física y ritmos de aprendizaje.<br />4. <strong>Fomentar la autonomía del alumnado </strong>en la toma de decisiones relacionadas con su actividad física y hábitos saludables.<br />5. Utilizar el proyecto como una oportunidad para <strong>desarrollar la competencia digital</strong> de forma transversal e integrada en el proceso de aprendizaje.<br />6. Prever posibles dificultades técnicas mediante <strong>estrategias alternativas</strong> (uso offline, trabajo en papel, apoyo entre iguales), garantizando la continuidad del aprendizaje.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnqa7tpv-c7wm20brc</odePageId>
+      <odeBlockId>20260405164033UJTFEP</odeBlockId>
+      <blockName>Estrategias de inclusión VitalFit 4.0</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>5</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqa7tpv-c7wm20brc</odePageId>
+          <odeBlockId>20260405164033UJTFEP</odeBlockId>
+          <odeIdeviceId>20260404214833688GKC</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">El proyecto VitalFit 4.0 se ha diseñado bajo los principios del Diseño Universal para el Aprendizaje (DUA), garantizando que todo el alumnado, independientemente de su punto de partida físico o digital, pueda alcanzar los objetivos. Se contemplan las siguientes medidas:</p>
+<p style="text-align: justify;"><strong>1. Múltiples formas de representación</strong>: Los contenidos se presentan en diferentes formatos (texto, imágenes y herramientas interactivas como Genially) para facilitar la comprensión.<br /><strong>2. Múltiples formas de acción y expresión</strong>: El alumnado puede registrar su progreso usando diferentes herramientas (Google Sheets, apps sencillas o soporte físico si fuera necesario), permitiendo que cada uno demuestre su aprendizaje según sus capacidades digitales.<br /><strong>3. Múltiples formas de implicación</strong>: Al centrarse en la autogestión de la propia salud y permitir la elección de ejercicios, se fomenta la motivación intrínseca y la autonomía, ajustando el nivel de esfuerzo a la condición física individual (evitando la frustración).<br /><strong>4. Flexibilidad en la evaluación</strong>: Se utilizan rúbricas claras que valoran el proceso y la mejora personal, no solo el rendimiento físico absoluto.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260404214833688GKC","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">El proyecto VitalFit 4.0 se ha diseñado bajo los principios del Diseño Universal para el Aprendizaje (DUA), garantizando que todo el alumnado, independientemente de su punto de partida físico o digital, pueda alcanzar los objetivos. Se contemplan las siguientes medidas:</p>\n<p style=\"text-align: justify;\"><strong>1. Múltiples formas de representación</strong>: Los contenidos se presentan en diferentes formatos (texto, imágenes y herramientas interactivas como Genially) para facilitar la comprensión.<br /><strong>2. Múltiples formas de acción y expresión</strong>: El alumnado puede registrar su progreso usando diferentes herramientas (Google Sheets, apps sencillas o soporte físico si fuera necesario), permitiendo que cada uno demuestre su aprendizaje según sus capacidades digitales.<br /><strong>3. Múltiples formas de implicación</strong>: Al centrarse en la autogestión de la propia salud y permitir la elección de ejercicios, se fomenta la motivación intrínseca y la autonomía, ajustando el nivel de esfuerzo a la condición física individual (evitando la frustración).<br /><strong>4. Flexibilidad en la evaluación</strong>: Se utilizan rúbricas claras que valoran el proceso y la mejora personal, no solo el rendimiento físico absoluto.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnqa7tq0-ipyl44f9x</odePageId>
+  <odeParentPageId>page-mnqa7tpn-1rbw0ddgj</odeParentPageId>
+  <pageName>Plan de Acción (Línea Temporal)</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Plan de Acción (Línea Temporal)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Plan de Acción (Línea Temporal)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnqa7tq0-ipyl44f9x</odePageId>
+      <odeBlockId>20260405164033TSLENG</odeBlockId>
+      <blockName>Cronograma</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqa7tq0-ipyl44f9x</odePageId>
+          <odeBlockId>20260405164033TSLENG</odeBlockId>
+          <odeIdeviceId>20260405001420045QHP</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">En esta sección encontrarás el cronograma de nuestro proyecto VitalFit 4.0. A continuación, puedes consultar la organización temporal de nuestro proyecto para que organices tu trabajo de forma autónoma. Tienes disponible una versión interactiva para navegar por las fases y un documento PDF descargable para tenerlo siempre a mano.</p>
+<p><a href="https://view.genially.com/69c0354b9b2bfee391a4b918" target="_blank" id="link_4" rel="noopener" title=""><span style="text-decoration: underline;" id="link_8">Presentación Genially</span></a>  (Actividad 7.1)</p>
+<p><a href="https://drive.google.com/file/d/1lIRYnfi7qqbc7Y080VpyAFmrNQB8k8jN/view?usp=drive_link" id="link_7" target="_blank" title="" rel="noopener"><span style="text-decoration: underline;">Pulsa aquí para descargar el Plan de Acción en formato PDF</span></a></p>
+<p><br /></p>
+<div style="width: 100%;">
+<div style="position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;"><iframe width="1200px" height="675px" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" title="linea temporal: proyecto vitalfit 4.0" frameborder="0" src="https://view.genially.com/69c0354b9b2bfee391a4b918" type="text/html" allowscriptaccess="always" allowfullscreen="allowfullscreen" scrolling="yes" allownetworking="all"></iframe></div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260405001420045QHP","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">En esta sección encontrarás el cronograma de nuestro proyecto VitalFit 4.0. A continuación, puedes consultar la organización temporal de nuestro proyecto para que organices tu trabajo de forma autónoma. Tienes disponible una versión interactiva para navegar por las fases y un documento PDF descargable para tenerlo siempre a mano.</p>\n<p><a href=\"https://view.genially.com/69c0354b9b2bfee391a4b918\" target=\"_blank\" id=\"link_4\" rel=\"noopener\" title=\"\"><span style=\"text-decoration: underline;\" id=\"link_8\">Presentación Genially</span></a>  (Actividad 7.1)</p>\n<p><a href=\"https://drive.google.com/file/d/1lIRYnfi7qqbc7Y080VpyAFmrNQB8k8jN/view?usp=drive_link\" id=\"link_7\" target=\"_blank\" title=\"\" rel=\"noopener\"><span style=\"text-decoration: underline;\">Pulsa aquí para descargar el Plan de Acción en formato PDF</span></a></p>\n<p><br /></p>\n<div style=\"width: 100%;\">\n<div style=\"position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;\"><iframe width=\"1200px\" height=\"675px\" style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%;\" title=\"linea temporal: proyecto vitalfit 4.0\" frameborder=\"0\" src=\"https://view.genially.com/69c0354b9b2bfee391a4b918\" type=\"text/html\" allowscriptaccess=\"always\" allowfullscreen=\"allowfullscreen\" scrolling=\"yes\" allownetworking=\"all\"></iframe></div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnqa7tq1-1v6zn6du0</odePageId>
+  <odeParentPageId>page-mnqa7tpn-1rbw0ddgj</odeParentPageId>
+  <pageName>Kit Digital</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Kit Digital</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Kit Digital</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnqa7tq1-1v6zn6du0</odePageId>
+      <odeBlockId>20260405164033IPJPVD</odeBlockId>
+      <blockName>&amp;nbsp;</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqa7tq1-1v6zn6du0</odePageId>
+          <odeBlockId>20260405164033IPJPVD</odeBlockId>
+          <odeIdeviceId>20260405013319576I9Y</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><h2>Bienvenido a tu centro de Recursos Digitales</h2>
+<p style="text-align: justify;">Para que este proyecto sea un éxito, hemos organizado todas las herramientas y materiales en dos grandes bloques que puedes encontrar en el menú de la izquierda (o desplegando esta sección):</p>
+<p style="text-align: justify;">&nbsp; &nbsp; <strong>&nbsp;1. Recursos para el Alumnado</strong>: Aquí encontrarás el Padlet con vídeos, tutoriales y guías prácticas para diseñar tus rutinas y mejorar tu técnica.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; <strong>2. Biblioteca del Docente</strong>: Un espacio con herramientas de gestión, fuentes científicas y el Symbaloo diseñado para la labor del profesorado.</p>
+<p style="text-align: justify;">Explora cada sección para equiparte con las mejores herramientas antes de empezar tu entrenamiento.</p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260405013319576I9Y","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h2>Bienvenido a tu centro de Recursos Digitales</h2>\n<p style=\"text-align: justify;\">Para que este proyecto sea un éxito, hemos organizado todas las herramientas y materiales en dos grandes bloques que puedes encontrar en el menú de la izquierda (o desplegando esta sección):</p>\n<p style=\"text-align: justify;\">    <strong> 1. Recursos para el Alumnado</strong>: Aquí encontrarás el Padlet con vídeos, tutoriales y guías prácticas para diseñar tus rutinas y mejorar tu técnica.</p>\n<p style=\"text-align: justify;\">      <strong>2. Biblioteca del Docente</strong>: Un espacio con herramientas de gestión, fuentes científicas y el Symbaloo diseñado para la labor del profesorado.</p>\n<p style=\"text-align: justify;\">Explora cada sección para equiparte con las mejores herramientas antes de empezar tu entrenamiento.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnqa7tq3-ajihsq7vm</odePageId>
+  <odeParentPageId>page-mnqa7tq1-1v6zn6du0</odeParentPageId>
+  <pageName>Recursos Alumnado  (Padlet)</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos Alumnado  (Padlet)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos Alumnado  (Padlet)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnqa7tq3-ajihsq7vm</odePageId>
+      <odeBlockId>20260405164033GLQYXJ</odeBlockId>
+      <blockName>Muro de consulta para el alumnado</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqa7tq3-ajihsq7vm</odePageId>
+          <odeBlockId>20260405164033GLQYXJ</odeBlockId>
+          <odeIdeviceId>20260405003139342L16</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 456px;"><img src="{{context_path}}/content/resources/pixelwanderer-smartwatch-10176308.png" title="Smartwatch" width="456" height="456" alt="Reloj inteligente" />
+<figcaption class="figcaption"><a href="https://pixabay.com/es/illustrations/reloj-inteligente-latido-del-coraz%c3%b3n-10176308/" class="author" target="_blank" rel="noopener">PixelWanderer</a>. <a href="https://pixabay.com/es/illustrations/reloj-inteligente-latido-del-coraz%c3%b3n-10176308/" class="title" target="_blank" rel="noopener"><em>Fuente: Pixabay. Autor: The_Double_A. Licencia: Pixabay License (CC0).</em></a> <span class="license"><span class="sep">(</span><span class="custom-license">Dominio público</span><span class="sep">)</span></span></figcaption>
+</figure>
+<p>En este espacio disponéis de una sección de recursos, vídeos y guías para ayudaros en vuestro entrenamiento diario.</p>
+<p><a href="https://padlet.com/joseja04/recursos-para-llevar-a-cabo-tu-proyecto-vitalfit-4-3jrumwpueqf13ny7" id="link_10" target="_blank" title="" rel="noopener"><span style="text-decoration: underline;">Recursos alumnado</span></a> (Actividad 5.1)</p>
+<p><br /></p>
+<div class="padlet-embed" style="border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;">
+<p style="padding: 0; margin: 0;"><iframe width="100" height="608" style="width: 100%; height: 608px; display: block; padding: 0; margin: 0;" src="https://padlet.com/embed/3jrumwpueqf13ny7" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write"></iframe></p>
+<div style="display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;"><a href="https://padlet.com?ref=embed" style="display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;" target="_blank" rel="noopener"><span aria-hidden="" style="color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;">Made with</span><img src="https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png" height="12" style="padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;" alt="Hecho con Padlet" /></a></div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260405003139342L16","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 456px;\"><img src=\"{{context_path}}/content/resources/pixelwanderer-smartwatch-10176308.png\" title=\"Smartwatch\" width=\"456\" height=\"456\" alt=\"Reloj inteligente\" />\n<figcaption class=\"figcaption\"><a href=\"https://pixabay.com/es/illustrations/reloj-inteligente-latido-del-coraz%c3%b3n-10176308/\" class=\"author\" target=\"_blank\" rel=\"noopener\">PixelWanderer</a>. <a href=\"https://pixabay.com/es/illustrations/reloj-inteligente-latido-del-coraz%c3%b3n-10176308/\" class=\"title\" target=\"_blank\" rel=\"noopener\"><em>Fuente: Pixabay. Autor: The_Double_A. Licencia: Pixabay License (CC0).</em></a> <span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Dominio público</span><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p>En este espacio disponéis de una sección de recursos, vídeos y guías para ayudaros en vuestro entrenamiento diario.</p>\n<p><a href=\"https://padlet.com/joseja04/recursos-para-llevar-a-cabo-tu-proyecto-vitalfit-4-3jrumwpueqf13ny7\" id=\"link_10\" target=\"_blank\" title=\"\" rel=\"noopener\"><span style=\"text-decoration: underline;\">Recursos alumnado</span></a> (Actividad 5.1)</p>\n<p><br /></p>\n<div class=\"padlet-embed\" style=\"border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;\">\n<p style=\"padding: 0; margin: 0;\"><iframe width=\"100\" height=\"608\" style=\"width: 100%; height: 608px; display: block; padding: 0; margin: 0;\" src=\"https://padlet.com/embed/3jrumwpueqf13ny7\" frameborder=\"0\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write\"></iframe></p>\n<div style=\"display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;\"><a href=\"https://padlet.com?ref=embed\" style=\"display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;\" target=\"_blank\" rel=\"noopener\"><span aria-hidden=\"\" style=\"color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;\">Made with</span><img src=\"https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png\" height=\"12\" style=\"padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;\" alt=\"Hecho con Padlet\" /></a></div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnqa7tq4-b6tkst4pi</odePageId>
+  <odeParentPageId>page-mnqa7tq1-1v6zn6du0</odeParentPageId>
+  <pageName>Recursos Docente (Symbaloo)</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos Docente (Symbaloo)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos Docente (Symbaloo)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnqa7tq4-b6tkst4pi</odePageId>
+      <odeBlockId>20260405164033ERPBYU</odeBlockId>
+      <blockName>Repositorio de consulta para el profesorado</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqa7tq4-b6tkst4pi</odePageId>
+          <odeBlockId>20260405164033ERPBYU</odeBlockId>
+          <odeIdeviceId>20260405005141033O2B</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Webmix con herramientas de gestión, evaluación y fuentes científicas para la implementación del proyecto VitalFit 4.0 en el aula.</p>
+<p><a href="https://www.symbaloo.com/mix/gestion-de-aula-ef" id="link_12" target="_blank" title="" rel="noopener"><span style="text-decoration: underline;">Repositorio profesor</span></a> (Actividad 5.1)</p>
+<p><a href="https://www.symbaloo.com/mix/gestion-de-aula-ef" target="_blank" title="" rel="noopener"><img src="{{context_path}}/content/resources/simbaloo.jpg" width="1380" height="917" alt="" /></a><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260405005141033O2B","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Webmix con herramientas de gestión, evaluación y fuentes científicas para la implementación del proyecto VitalFit 4.0 en el aula.</p>\n<p><a href=\"https://www.symbaloo.com/mix/gestion-de-aula-ef\" id=\"link_12\" target=\"_blank\" title=\"\" rel=\"noopener\"><span style=\"text-decoration: underline;\">Repositorio profesor</span></a> (Actividad 5.1)</p>\n<p><a href=\"https://www.symbaloo.com/mix/gestion-de-aula-ef\" target=\"_blank\" title=\"\" rel=\"noopener\"><img src=\"{{context_path}}/content/resources/simbaloo.jpg\" width=\"1380\" height=\"917\" alt=\"\" /></a><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnqa7tq5-1l09pzi7t</odePageId>
+  <odeParentPageId>page-mnqa7tpn-1rbw0ddgj</odeParentPageId>
+  <pageName>Navegación Segura y Ética</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Navegación Segura y Ética</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Navegación Segura y Ética</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnqa7tq5-1l09pzi7t</odePageId>
+      <odeBlockId>20260405164033URQFMG</odeBlockId>
+      <blockName>¿Sabes qué pasa con tus datos en la red?</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqa7tq5-1l09pzi7t</odePageId>
+          <odeBlockId>20260405164033URQFMG</odeBlockId>
+          <odeIdeviceId>20260405010154707JIW</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 521px;"><img src="{{context_path}}/content/resources/geralt-security-7534995.jpg" title="Pixabay. Protección de datos (CC0)." width="521" height="190" alt="Protección de datos" />
+<figcaption class="figcaption"><a href="https://pixabay.com/es/illustrations/seguridad-candado-redes-internet-7534995/" class="author" target="_blank" rel="noopener">geralt</a>. <span class="title"><em>Pixabay. Protección de datos (CC0)</em></span> <span class="license"><span class="sep">(</span><span class="custom-license">Dominio público</span><span class="sep">)</span></span></figcaption>
+</figure>
+<h6 style="text-align: justify;">Compromiso VitalFit 4.0: Tu privacidad es lo primero</h6>
+<p style="text-align: justify;">En este proyecto vamos a usar aplicaciones y herramientas digitales para mejorar nuestra salud. Pero, antes de empezar, debemos asegurarnos de que nuestra "huella digital" sea segura.</p>
+<p style="text-align: justify;">Pautas clave:</p>
+<ul style="text-align: justify;">
+<li style="text-align: left;">Tus datos son tuyos: nunca compartas contraseñas ni datos sensibles en las aplicaciones de registro físico.</li>
+<li style="text-align: left;">Uso de imágenes: si subes fotos de tus entrenamientos al Padlet, asegúrate de que no aparezcan otras personas sin su permiso.</li>
+<li style="text-align: left;">Reglas de juego en la red: mantén siempre un tono respetuoso en los espacios comunes digitales del proyecto, actuando siempre con respeto hacia los compañeros.</li>
+</ul>
+<p style="text-align: justify;">Para cumplir con la normativa vigente (RGPD), hemos preparado un documento detallado con las garantías de tus derechos digitales. (Actividad 2.3)</p>
+<p><a href="https://drive.google.com/file/d/1pDcwR3M2KxR3Q6YunAn7ffwKobjJ7MkQ/view?usp=sharing" id="link_13" target="_blank" title="" rel="noopener"><span style="text-decoration: underline;"> Pulsa aquí para leer la guía de Protección de Datos Personales del proyecto en PDF</span></a></p>
+<p><a href="https://view.genially.com/69b83dac5bcf8fa2ea171861" id="link_15" target="_blank" title="" rel="noopener"><span style="text-decoration: underline;">Infografía protección de datos</span></a></p>
+<div style="width: 100%;">
+<div style="position: relative; padding-bottom: 200%; padding-top: 0; height: 0;"><iframe width="800px" height="1600px" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" title="12. PERMISOS Y LICENCIAS" frameborder="0" src="https://view.genially.com/69b83dac5bcf8fa2ea171861" type="text/html" allowscriptaccess="always" allowfullscreen="allowfullscreen" scrolling="yes" allownetworking="all"></iframe></div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260405010154707JIW","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 521px;\"><img src=\"{{context_path}}/content/resources/geralt-security-7534995.jpg\" title=\"Pixabay. Protección de datos (CC0).\" width=\"521\" height=\"190\" alt=\"Protección de datos\" />\n<figcaption class=\"figcaption\"><a href=\"https://pixabay.com/es/illustrations/seguridad-candado-redes-internet-7534995/\" class=\"author\" target=\"_blank\" rel=\"noopener\">geralt</a>. <span class=\"title\"><em>Pixabay. Protección de datos (CC0)</em></span> <span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Dominio público</span><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<h6 style=\"text-align: justify;\">Compromiso VitalFit 4.0: Tu privacidad es lo primero</h6>\n<p style=\"text-align: justify;\">En este proyecto vamos a usar aplicaciones y herramientas digitales para mejorar nuestra salud. Pero, antes de empezar, debemos asegurarnos de que nuestra \"huella digital\" sea segura.</p>\n<p style=\"text-align: justify;\">Pautas clave:</p>\n<ul style=\"text-align: justify;\">\n<li style=\"text-align: left;\">Tus datos son tuyos: nunca compartas contraseñas ni datos sensibles en las aplicaciones de registro físico.</li>\n<li style=\"text-align: left;\">Uso de imágenes: si subes fotos de tus entrenamientos al Padlet, asegúrate de que no aparezcan otras personas sin su permiso.</li>\n<li style=\"text-align: left;\">Reglas de juego en la red: mantén siempre un tono respetuoso en los espacios comunes digitales del proyecto, actuando siempre con respeto hacia los compañeros.</li>\n</ul>\n<p style=\"text-align: justify;\">Para cumplir con la normativa vigente (RGPD), hemos preparado un documento detallado con las garantías de tus derechos digitales. (Actividad 2.3)</p>\n<p><a href=\"https://drive.google.com/file/d/1pDcwR3M2KxR3Q6YunAn7ffwKobjJ7MkQ/view?usp=sharing\" id=\"link_13\" target=\"_blank\" title=\"\" rel=\"noopener\"><span style=\"text-decoration: underline;\"> Pulsa aquí para leer la guía de Protección de Datos Personales del proyecto en PDF</span></a></p>\n<p><a href=\"https://view.genially.com/69b83dac5bcf8fa2ea171861\" id=\"link_15\" target=\"_blank\" title=\"\" rel=\"noopener\"><span style=\"text-decoration: underline;\">Infografía protección de datos</span></a></p>\n<div style=\"width: 100%;\">\n<div style=\"position: relative; padding-bottom: 200%; padding-top: 0; height: 0;\"><iframe width=\"800px\" height=\"1600px\" style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%;\" title=\"12. PERMISOS Y LICENCIAS\" frameborder=\"0\" src=\"https://view.genially.com/69b83dac5bcf8fa2ea171861\" type=\"text/html\" allowscriptaccess=\"always\" allowfullscreen=\"allowfullscreen\" scrolling=\"yes\" allownetworking=\"all\"></iframe></div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnqa7tq5-0hx9ccy4z</odePageId>
+  <odeParentPageId>page-mnqa7tpn-1rbw0ddgj</odeParentPageId>
+  <pageName>El Reto Final: Tu Kit de Gestión VitalFit 4.0</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>El Reto Final: Tu Kit de Gestión VitalFit 4.0</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>El Reto Final: Tu Kit de Gestión VitalFit 4.0</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>El Reto Final: Tu Kit de Gestión VitalFit 4.0</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnqa7tq5-0hx9ccy4z</odePageId>
+      <odeBlockId>20260405164033USOPZW</odeBlockId>
+      <blockName>Productos a entregar</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqa7tq5-0hx9ccy4z</odePageId>
+          <odeBlockId>20260405164033USOPZW</odeBlockId>
+          <odeIdeviceId>20260405014811505X1M</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 1536px;"><img src="{{context_path}}/content/resources/geralt-statistics-3338107_1920.jpg" title="Pixabay. Análisis de progreso (CC0)." width="1536" height="1086" alt="Análisis de progreso" />
+<figcaption class="figcaption"><a href="https://pixabay.com/es/illustrations/estad%c3%adsticas-flechas-tendencia-3338107/" class="author" target="_blank" rel="noopener">geralt</a>. <span class="title"><em>Pixabay. Análisis de progreso (CC0).</em></span> <span class="license"><span class="sep">(</span><span class="custom-license">Dominio público</span><span class="sep">)</span></span></figcaption>
+</figure>
+<p style="text-align: justify;">¿Qué debes entregar para superar el reto?</p>
+<p style="text-align: justify;">Para completar tu proyecto VitalFit 4.0, es necesario que entregues estos dos documentos digitales:</p>
+<p style="text-align: justify;"><strong>1. Diario de Seguimiento (Google Sheets):</strong> </p>
+<ul style="text-align: justify;">
+<li>Deberás usar la hoja de cálculo para registrar tus sesiones de entrenamiento semanales.</li>
+<li>Incluye los datos de carga (repeticiones, series) y tus sensaciones tras el ejercicio.</li>
+<li>Esto nos servirá para analizar tu progresión real mediante estadísticas y gráficas sencillas.</li>
+</ul>
+<p style="text-align: justify;"><strong>2. Informe Visual de Resultados (Canva):</strong></p>
+<ul style="text-align: justify;">
+<li>Crea un diseño atractivo donde resumas tu evolución durante el trimestre.</li>
+<li>Incluye tus conclusiones personales: ¿Cómo ha mejorado tu descanso o tu concentración en los estudios?.</li>
+<li>Este documento es tu "presentación final" donde demuestras tu autonomía y compromiso con tu salud.</li>
+</ul>
+<p style="text-align: justify;">Lugar de entrega: Ambos archivos (o sus enlaces compartidos) deben subirse a la plataforma Moodle del centro <em>en los plazos indicados en el Plan de Acción</em>.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260405014811505X1M","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 1536px;\"><img src=\"{{context_path}}/content/resources/geralt-statistics-3338107_1920.jpg\" title=\"Pixabay. Análisis de progreso (CC0).\" width=\"1536\" height=\"1086\" alt=\"Análisis de progreso\" />\n<figcaption class=\"figcaption\"><a href=\"https://pixabay.com/es/illustrations/estad%c3%adsticas-flechas-tendencia-3338107/\" class=\"author\" target=\"_blank\" rel=\"noopener\">geralt</a>. <span class=\"title\"><em>Pixabay. Análisis de progreso (CC0).</em></span> <span class=\"license\"><span class=\"sep\">(</span><span class=\"custom-license\">Dominio público</span><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p style=\"text-align: justify;\">¿Qué debes entregar para superar el reto?</p>\n<p style=\"text-align: justify;\">Para completar tu proyecto VitalFit 4.0, es necesario que entregues estos dos documentos digitales:</p>\n<p style=\"text-align: justify;\"><strong>1. Diario de Seguimiento (Google Sheets):</strong> </p>\n<ul style=\"text-align: justify;\">\n<li>Deberás usar la hoja de cálculo para registrar tus sesiones de entrenamiento semanales.</li>\n<li>Incluye los datos de carga (repeticiones, series) y tus sensaciones tras el ejercicio.</li>\n<li>Esto nos servirá para analizar tu progresión real mediante estadísticas y gráficas sencillas.</li>\n</ul>\n<p style=\"text-align: justify;\"><strong>2. Informe Visual de Resultados (Canva):</strong></p>\n<ul style=\"text-align: justify;\">\n<li>Crea un diseño atractivo donde resumas tu evolución durante el trimestre.</li>\n<li>Incluye tus conclusiones personales: ¿Cómo ha mejorado tu descanso o tu concentración en los estudios?.</li>\n<li>Este documento es tu \"presentación final\" donde demuestras tu autonomía y compromiso con tu salud.</li>\n</ul>\n<p style=\"text-align: justify;\">Lugar de entrega: Ambos archivos (o sus enlaces compartidos) deben subirse a la plataforma Moodle del centro <em>en los plazos indicados en el Plan de Acción</em>.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnqa7tq6-og3jayuba</odePageId>
+  <odeParentPageId>page-mnqa7tpn-1rbw0ddgj</odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnqa7tq6-og3jayuba</odePageId>
+      <odeBlockId>20260405164033EWUFMT</odeBlockId>
+      <blockName>&amp;nbsp;</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqa7tq6-og3jayuba</odePageId>
+          <odeBlockId>20260405164033EWUFMT</odeBlockId>
+          <odeIdeviceId>20260405021151861DW3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h2>Instrumentos de evaluación</h2>
+<p style="text-align: justify;">En esta sección puedes consultar cómo vamos a valorar tu trabajo en el proyecto VitalFit 4.0. Utilizaremos rúbricas detalladas para que sepas en todo momento qué aspectos de tu diario en Google Sheets y tu informe en Canva son los más importantes.</p>
+<p><a href="https://drive.google.com/file/d/15qYIm-7v6M9avzMmtZZc43BCNQ0j8uRK/view?usp=drive_link" id="link_16" target="_blank" title="" rel="noopener"><span style="text-decoration: underline;">Instrumentos de evaluación</span></a>  (Actividad 8.1)</p>
+<p><embed width="100%" height="300" src="{{context_path}}/content/resources/Tarea 8_Instrumentos de evaluación que vamos a utilizar para evaluar algunas tareas de nuestro proyecto-1.pdf" type="application/pdf"></embed></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260405021151861DW3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h2>Instrumentos de evaluación</h2>\n<p style=\"text-align: justify;\">En esta sección puedes consultar cómo vamos a valorar tu trabajo en el proyecto VitalFit 4.0. Utilizaremos rúbricas detalladas para que sepas en todo momento qué aspectos de tu diario en Google Sheets y tu informe en Canva son los más importantes.</p>\n<p><a href=\"https://drive.google.com/file/d/15qYIm-7v6M9avzMmtZZc43BCNQ0j8uRK/view?usp=drive_link\" id=\"link_16\" target=\"_blank\" title=\"\" rel=\"noopener\"><span style=\"text-decoration: underline;\">Instrumentos de evaluación</span></a>  (Actividad 8.1)</p>\n<p><embed width=\"100%\" height=\"300\" src=\"{{context_path}}/content/resources/Tarea 8_Instrumentos de evaluación que vamos a utilizar para evaluar algunas tareas de nuestro proyecto-1.pdf\" type=\"application/pdf\"></embed></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnqa7tq6-wqu3sf7s9</odePageId>
+  <odeParentPageId>page-mnqa7tpn-1rbw0ddgj</odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnqa7tq6-wqu3sf7s9</odePageId>
+      <odeBlockId>20260405164033HLJXWT</odeBlockId>
+      <blockName>&amp;nbsp;</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqa7tq6-wqu3sf7s9</odePageId>
+          <odeBlockId>20260405164033HLJXWT</odeBlockId>
+          <odeIdeviceId>20260405021806847HS4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><h2>Ficha Técnica del Proyecto</h2>
+<ul>
+<li style="text-align: justify;">Autoría: José J. Sánchez Palos</li>
+<li style="text-align: justify;">Descripción: Proyecto de autogestión de la condición física y bienestar integral para 4º de ESO, diseñado para el curso de Competencia Digital Docente B2.</li>
+<li style="text-align: justify;">Licencia: Este recurso se publica bajo una licencia Creative Commons Reconocimiento-NoComercial-CompartirIgual (CC BY-NC-SA).</li>
+<li style="text-align: justify;">Herramienta de autor: Creado con eXeLearning 3.0.2</li>
+</ul>
+<p style="text-align: justify;">Este recurso es abierto y puede ser descargado para su reutilización por otros docentes.</p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260405021806847HS4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h2>Ficha Técnica del Proyecto</h2>\n<ul>\n<li style=\"text-align: justify;\">Autoría: José J. Sánchez Palos</li>\n<li style=\"text-align: justify;\">Descripción: Proyecto de autogestión de la condición física y bienestar integral para 4º de ESO, diseñado para el curso de Competencia Digital Docente B2.</li>\n<li style=\"text-align: justify;\">Licencia: Este recurso se publica bajo una licencia Creative Commons Reconocimiento-NoComercial-CompartirIgual (CC BY-NC-SA).</li>\n<li style=\"text-align: justify;\">Herramienta de autor: Creado con eXeLearning 3.0.2</li>\n</ul>\n<p style=\"text-align: justify;\">Este recurso es abierto y puede ser descargado para su reutilización por otros docentes.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnqa7tq6-wqu3sf7s9</odePageId>
+      <odeBlockId>block-1775635764536-nm6mnk30r</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnqa7tq6-wqu3sf7s9</odePageId>
+          <odeBlockId>block-1775635764536-nm6mnk30r</odeBlockId>
+          <odeIdeviceId>idevice-1775635764535-a85v946uv</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Proyecto Vitalfit 4.0: Diseño y Gestión de un estilo de Vida Activo y Saludable</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Proyecto de competencia digital y autogestión de la condición física para el bienestar integral y la salud mental, dirigido al alumnado de 4º de ESO para fomentar la toma de decisiones autónomas sobre el estilo de vida saludable.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">José J. Sánchez Palos</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">Dominio público</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
